@@ -4,7 +4,7 @@ A single reusable Codex Skill that diagnoses repeated Responses WebSocket reconn
 
 ## Install
 
-Clone this repository, then copy either skill directory into the user's discoverable skills directory:
+Clone this repository, then copy the Skill directory into the user's discoverable skills directory:
 
 ```powershell
 git clone https://github.com/Lang45/codex-skills.git
@@ -32,4 +32,3 @@ For a third-party relay or proxy, use that provider's documented base URL and cr
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
