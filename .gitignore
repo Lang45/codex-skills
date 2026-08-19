@@ -1,0 +1,8 @@
+# Local validation artifacts
+*.log
+*.tmp
+__pycache__/
+.venv/
+work/
+outputs/
+
