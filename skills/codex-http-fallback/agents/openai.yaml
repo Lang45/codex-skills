@@ -1,0 +1,8 @@
+interface:
+  display_name: "Codex HTTP Fallback"
+  short_description: "Apply and verify the native Codex HTTP fallback"
+  default_prompt: "Use $codex-http-fallback to diagnose and, if authorized, apply the native-subscription HTTP fallback for repeated Codex reconnects."
+
+policy:
+  allow_implicit_invocation: true
+
